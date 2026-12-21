@@ -90,4 +90,4 @@ Note: H3 v4 is required (`pip install h3`). Older v3 uses different function nam
 
 ## Author
 
-Your Name · [LinkedIn](https://linkedin.com/in/chaitanyamayekar21) · [GitHub](https://github.com/chaitanyaamayekar)
+Chaitanya Mayekar · [LinkedIn](https://linkedin.com/in/chaitanyamayekar21) · [GitHub](https://github.com/chaitanyaamayekar)
